@@ -6,7 +6,7 @@ focused). Family sites and client work (e.g. `bbsystems.us`) are now framed as "
 company, and a "Services" section covers non-software work (currently just lawn care/landscaping).
 Not merged to `main` yet -- still reviewing layout/formatting before deciding on this direction for real.
 
-The landing page at the root of `hurd.cc` -- links out to immediate family's own sites (`ryan.hurd.cc`, `alycia.hurd.cc`, `blog.hurd.cc`, `ramona.bauch.cc`, `braden.tucker.bid`) and client work (`bbsystems.us`), regardless of which domain each one actually lives on. Nothing dynamic: no portfolio-api calls, no backend, just a static page.
+The landing page at the root of `hurd.cc` -- links out to immediate family's own sites (`ryan.hurd.cc`, `alycia.hurd.cc`, `blog.hurd.cc`, `ramona.bauch.cc`, `braden.tucker.bid`) and client work (`bbsystems.us`, `frontporchmn.com`, `dealdropmn.com`), regardless of which domain each one actually lives on. Nothing dynamic: no portfolio-api calls, no backend, just a static page.
 
 Built with Vite + React, deployed as a Cloudflare Worker with static assets -- same pattern as the rest of the family's sites (`alycias-portfolio`, `ramonas-portfolio`), just without a custom Worker script since there's no `/api/*` route or proxy needed here.
 
