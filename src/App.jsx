@@ -9,6 +9,18 @@ const works = [
     description: 'IT consulting, PC repair, and custom computers -- built for Cruz Gregory.',
   },
   {
+    name: 'Front Porch Home Buyers',
+    href: 'https://frontporchmn.com',
+    description:
+      'Cash home buyers in Minnesota -- rebranded from Sno Worries Homebuyers onto a new domain, with SEO, a Meet the Team page, lead forms routed into their CRM, and ongoing maintenance.',
+  },
+  {
+    name: 'DealDrop MN',
+    href: 'https://dealdropmn.com',
+    description:
+      'Off-market Minnesota real estate deals for investors -- SEO, a WordPress deal editor, buyers-list lead forms, and ongoing maintenance.',
+  },
+  {
     name: 'The Hurd Blog',
     href: 'https://blog.hurd.cc',
     description: 'Family notes, projects, and the occasional recipe.',
