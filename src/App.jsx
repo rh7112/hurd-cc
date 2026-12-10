@@ -12,13 +12,13 @@ const works = [
     name: 'Front Porch Home Buyers',
     href: 'https://frontporchmn.com',
     description:
-      'Cash home buyers in Minnesota -- rebranded from Sno Worries Homebuyers onto a new domain, with SEO, a Meet the Team page, lead forms routed into their CRM, and ongoing maintenance for Paul Gilliam.',
+      'Cash home buyers in Minnesota -- rebranded from Sno Worries Homebuyers onto a new domain, with SEO, a Meet the Team page, lead forms routed into their CRM, and ongoing maintenance.',
   },
   {
     name: 'DealDrop MN',
     href: 'https://dealdropmn.com',
     description:
-      'Off-market Minnesota real estate deals for investors -- SEO, a WordPress deal editor, buyers-list lead forms, and ongoing maintenance for Paul Gilliam.',
+      'Off-market Minnesota real estate deals for investors -- SEO, a WordPress deal editor, buyers-list lead forms, and ongoing maintenance.',
   },
   {
     name: 'The Hurd Blog',
